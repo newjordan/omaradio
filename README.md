@@ -139,7 +139,7 @@ Without it `M` says so and `m` keeps the eight built-in presets.
 
 ## License
 
-omaradio is [MIT](LICENSE) © 2026 Frosty40.
+omaradio is [MITNC-1.0](LICENSE) (MIT + NO CLAUDE) © 2026 Jordan Newman / OmniSpace Technologies LLC.
 
 CrabMusic's MIT notice is preserved in
 [`third_party/CRABMUSIC_LICENSE`](third_party/CRABMUSIC_LICENSE). mpv
